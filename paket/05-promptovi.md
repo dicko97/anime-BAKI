@@ -51,14 +51,6 @@ Cold neon green street light behind him, one yellow street lamp, almost perfect 
 
 ## Dodatni kadrovi za sledeće scene
 
-### Dva sata (korišćen u uzorku 01)
-
-```text
-Extreme close-up insert in a dark apartment: in the left foreground a young man's wrist in a wet
-dark sleeve with a cheap black digital watch, grey LCD showing 7:08. Behind it an old CRT television
-glowing neon green with the time 7:12. Only two light sources, no faces.
-```
-
 ### Voz (epizoda 3)
 
 ```text
@@ -76,7 +68,64 @@ face in his hands. In the rain-stained mirror his reflection is already standing
 perfectly dry, hood up, watching him with a patient smile. Cold blue-green light, one flickering bulb.
 ```
 
-## Kadrovi verzije 2 (korišćeni u uzorku 01)
+## Kadrovi verzije 3 (korišćeni u uzorku 01)
+
+### Prazna kutija
+
+```text
+High angle looking down into an old dark wooden savings box standing open on tatami at night, hinged lid thrown back,
+small metal lock plate. The box is completely empty: on the dusty bare wood a clean pale rectangle where money used
+to lie, two snapped brown rubber bands, one small coin, a torn empty envelope hanging over the rim.
+One hard beam of washed-out yellow light falls exactly on the pale rectangle, everything around sinks into
+cold grey-green darkness, scattered blank papers, an emptied drawer in the background. No people, no blood.
+```
+
+### Ista kutija, puna (toplo sećanje)
+
+```text
+A warm memory: the same old wooden box full of neatly banded bundles of plain banknotes without readable print
+and one brown envelope. A young man's hand in a dark sleeve puts down one more bundle; an old woman's thin
+wrinkled hand rests gently on top of his. Overexposed washed-out yellow light, milky haze, soft focus. No faces.
+```
+
+### Vizija: senka dodiruje čoveka
+
+```text
+Long open-air corridor of an old Japanese apartment block at night, deep one-point perspective, sickly pale green light.
+On the left, seen from behind, a young man in a dark hoodie stands completely still, arms hanging down.
+His shadow does not match him: it stretches far along the wet floor, rises, and its long thin hand touches
+the back of a tall man in a long black coat standing at the far end with his back to us. Only bone-green and black.
+```
+
+```text
+Close-up of the back of a man in a black coat. A flat black shadow of a hand, with no body attached, lies between his
+shoulder blades. From the fingertips the coat cracks into horizontal slices that slide sideways like a damaged
+video recording, with thin glowing green edges. Blurred pale green corridor. No real hand, no blood.
+```
+
+### Čovek glitchuje i ono što on vidi
+
+```text
+Front view of a 50-year-old man with neatly combed greying hair, black coat, white shirt and tie, hands raised.
+His face is a blank black void. His body breaks apart like a damaged video signal: horizontal slices displaced,
+a green ghost copy slipping left and a red ghost copy slipping right. A black shadow hand rests on his shoulder.
+```
+
+```text
+What the man sees: the same corridor grown endless and coiling upward into a spiral of identical balconies,
+every door open, in each doorway a tall still figure with a hood and a single red eye. The floor is black water.
+Far away in the pale light one tiny human silhouette. Bone-white and black, no text.
+```
+
+### Senka njegove šake
+
+```text
+First-person view: a young man's right hand lies flat and still on tatami under a bare hanging bulb.
+Its shadow is wrong: far too large, with long living fingers spread wide, reaching away from the hand.
+Cold olive-green darkness, blank papers, one mandarin at the edge. No face, no text.
+```
+
+## Kadrovi verzije 2 (i dalje u uzorku 01)
 
 ### Baka leži, samo senka
 
@@ -87,15 +136,6 @@ On it falls one huge, sharply readable shadow: an elderly woman lying collapsed 
 round hair bun, one thin arm stretched out limp with open fingers. Beside her the shadow of a knocked-over chair.
 The woman herself is not visible, only her shadow. Foreground: tipped-over tea cup, spilled tea, brown knitted shawl.
 Cold grey-green darkness around, rainy window at the edge. No blood, no gore, no face.
-```
-
-### Sećanje na dodir
-
-```text
-A memory image: extreme close-up of a young man's open hand pressed flat between the shoulder blades
-of a tall stranger in a long black coat, seen from behind. Concentric ripples spread through the cloth
-as if the coat were dark water, and its outline doubles and slips to the left like a delayed second image.
-Corridor dissolving into overexposed washed-out yellow light, milky haze, burnt film edges, dust. No faces.
 ```
 
 ### Preobražaj, pravo u kameru

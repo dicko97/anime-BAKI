@@ -2,9 +2,9 @@
 
 ## Logline
 
-> Kad iscrpljeni mladić zakasni kući četiri minuta i izgubi baku, otkriva da dodirom može tuđu stvarnost da pomeri za ista ta četiri minuta. Dok traži krivca, svaki trag je napisan njegovim rukopisom.
+> Iscrpljeni mladić zakasni kući i zatekne praznu kutiju u kojoj je čuvao sav novac, a pored nje baku na podu. Te noći se u njemu otvori moć: koga dodirne, taj vidi ono što on izabere. Kreće da nađe krivca i kroz tuđe glave otvara sva vrata, a svaki trag je napisan njegovim rukopisom.
 
-**Pitch u jednoj rečenici:** osvetnik juri čoveka koji je dao adresu, a gledalac pre njega shvati da je to on.
+**Pitch u jednoj rečenici:** osvetnik juri čoveka koji je rekao gde stoji novac, a usput postaje gori od svakoga koga juri.
 
 **Format:** 8 epizoda, 20 minuta ±2. Ručno crtani izgled 80-ih i 90-ih, sporiji tempo.
 
@@ -12,15 +12,16 @@
 
 | Faza | Epizode | Šta Erā veruje | Šta gledalac zna |
 |---|---|---|---|
-| **Žrtva** | 1–2 | Neko mi je ovo uradio. | Nešto prećutkuje o ta četiri minuta. |
-| **Sumnjivac** | 3–5 | Neko mi namešta. | Dokazi vode ka njemu, i nisu lažni. |
-| **Saučesnik** | 6–8 | Uradio sam to. | Pitanje više nije ko, nego šta će sad. |
+| **Žrtva** | 1–2 | Neko mi je ovo uradio. | Kad je ugledao praznu kutiju, prećutao je nešto. |
+| **Osvetnik** | 3–5 | Smem, jer sam u pravu. | Dokazi vode ka njemu, a svaki dodir je malo gori od prethodnog. |
+| **Zli lik** | 6–8 | Stvarno je ono što ja pokažem. | Pitanje više nije ko je kriv, nego ko će njega da zaustavi. |
 
-## Tri niti koje idu kroz celu sezonu
+## Četiri niti koje idu kroz celu sezonu
 
-1. **Boja:** topla isprana žuta je sećanje na baku. Iz epizode u epizodu je ima sve manje. U sedmoj je nema uopšte.
-2. **Satovi:** Erin ručni sat pokazuje 7:08 od prve epizode. Svet je uvek četiri minuta ispred.
-3. **Prag:** svaka epizoda se završava na nekim vratima.
+1. **Boja:** topla isprana žuta je sećanje na baku. Iz epizode u epizodu je ima sve manje, jer ta sećanja troši na druge. Bledozelena je ono što on nekome pokazuje, i nje je sve više.
+2. **Senka:** u prvoj epizodi se samo pomeri mimo njega. U trećoj ide korak ispred. U šestoj sama dodiruje ljude. U osmoj on kleči, a ona stoji.
+3. **Kutija:** prazna je od prve epizode. Na kraju svake epizode u njoj je nešto novo: kaseta, karta za voz, list sa spiska. Novac se nikad ne vrati.
+4. **Prag:** svaka epizoda se završava na nekim vratima.
 
 # 4. Epizode
 
@@ -28,58 +29,58 @@
 
 **Trajanje:** 20:00 · **Faza:** žrtva
 
-Poslednji običan dan. Erā radi dva posla, baki kupuje mandarine i kasni. Prolaz, izlog, papir. Zatim vrata stana i senka na podu. Završava se scenom iz uzorka 01: sećanje na dodir, otkriće moći i preobražaj.
+Poslednji običan dan. Erā radi dva posla, baki kupuje mandarine i kasni. Prolaz, izlog, papir. Zatim vrata stana. Prvo ugleda praznu kutiju u kojoj mu je bio sav novac, pa tek onda baku na podu. Završava se scenom iz uzorka 01: vizija moći i preobražaj.
 
 | Element | Izbor |
 |---|---|
-| **Likovi** | Erā, baka (samo ruke, senka i glas), Yū, glas šefa magacina, silueta na vratima |
+| **Likovi** | Erā, baka (samo ruke, senka i glas), Yū, glas šefa magacina, čovek u kaputu (samo u viziji) |
 | **Tempo** | Spor, 7–9 s po kadru. Od 16. minuta kadrovi se skraćuju na 1–3 s. Kad se preobražaj završi, slika stane i gleda pravo u nas |
 | **Kamera** | Statična, u visini kukova. Prvi pokret kamere u epizodi je tek kad primeti da su vrata otključana |
-| **Prelazi** | Rez na zvuk: skener, frižider, ključ. Pretapanje postoji samo jednom, kroz belo, kad iskoči sećanje na dodir |
+| **Prelazi** | Rez na zvuk: skener, frižider, ključ. Pretapanje postoji samo jednom, kroz bledozeleno, kad probije vizija |
 | **Pozadine** | Magacin, noćna prodavnica, prolaz sa izlogom, hodnik zgrade, soba |
-| **Zvuk** | Bez muzike do 14. minuta. Neon i transformator na istom tonu kao zvono u ušima posle otkrića |
+| **Zvuk** | Bez muzike do 14. minuta. Neon i transformator na istom tonu kao zvono u ušima kad ugleda kutiju |
 | **Ključna linija** | `JP: ただいま…… \| EN: Tadaima… \| SR: Kod kuće sam…` |
-| **Kraj** | Sećanje na dodir, četiri minuta koja fale, preobražaj. Isto `Tadaima` sa početka, sad drugim glasom, pa mrak |
+| **Kraj** | Vizija: njegova senka dodirne čoveka i čovek se raspada. Zatim preobražaj. Isto `Tadaima` sa početka, sad drugim glasom, pa mrak |
 
-## Epizoda 2: 四分 (*Yon-pun*, „Četiri minuta")
+## Epizoda 2: 見ろ (*Miro*, „Gledaj")
 
 **Trajanje:** 19:30 · **Faza:** žrtva
 
-Soba je izgledala kao mesto ubistva, a policija beleži provalu i smrt od srca. Erā zna da je dodir nešto uradio, ali ne zna šta. Ponavlja ga na šefu koji mu ne isplaćuje smene i shvata pravilo. Uveče ne može da se seti kakvu je pesmu baka pevušila.
+Policija beleži provalu i smrt od srca. Za novac iz kutije niko ne može da potvrdi da je postojao. Erā stalno vraća onu viziju i ne zna šta je video. Šef mu ne isplaćuje poslednje smene i Erā ga uhvati za rukav. Šef odjednom gleda u praznu kasu, u praznu halu, u praznu kuću, i sam mu gura novac u ruke. Kad ga Erā pusti, šef ne zna zašto plače. Te večeri Erā ne može da se seti pesme koju je baka pevušila.
 
 | Element | Izbor |
 |---|---|
 | **Likovi** | Erā, inspektorka Morinaga (prvi put), šef magacina, Yū |
-| **Tempo** | Isti događaj vidimo dva puta: jednom kako ga pamti šef, jednom kako se desio |
-| **Kamera** | Dva ugla iste scene sa iste visine. Razlika je samo u položaju sata na zidu |
-| **Prelazi** | Skok za četiri minuta: rez usred reči, reč se završava u drugom prostoru |
+| **Tempo** | Isti događaj vidimo dva puta: jednom onako kako ga vidi šef, jednom kako se stvarno desio |
+| **Kamera** | Dva ugla iste scene sa iste visine. U stvarnoj verziji Erā samo stoji i drži ga za rukav |
+| **Prelazi** | Rez na dodir. Čim prsti popuste, slika se vrati usred pokreta |
 | **Pozadine** | Policijska soba bez prozora, magacin, kupatilo, sprovod u maloj sali |
-| **Zvuk** | Posle svakog korišćenja moći nestane po jedan zvuk iz prostora: ventilator, sat, kiša |
-| **Ključna linija** | `JP: 四分だけ、……貸して。 \| EN: Yon-pun dake, …kashite. \| SR: Samo četiri minuta… pozajmi mi.` |
-| **Kraj** | U rancu nalazi kasetu sa svojim rukopisom na nalepnici: 「聞くな」 (*Kiku na*, „Ne slušaj") |
+| **Zvuk** | Posle svakog korišćenja moći nestane po jedan zvuk iz prostora: ventilator, čajnik, kiša |
+| **Ključna linija** | `JP: 見ろ。……ちゃんと、見ろ。 \| EN: Miro. …Chanto, miro. \| SR: Gledaj. …Gledaj kako treba.` |
+| **Kraj** | Vraća se kutiji. U njoj je kaseta sa njegovim rukopisom na nalepnici: 「聞くな」 (*Kiku na*, „Ne slušaj") |
 
 ## Epizoda 3: ガラス (*Garasu*, „Staklo")
 
-**Trajanje:** 21:00 · **Faza:** žrtva → sumnjivac
+**Trajanje:** 21:00 · **Faza:** žrtva → osvetnik
 
-Prati čoveka u mantilu kroz poslednji voz. Odrazi u prozoru rade stvari koje on još nije uradio. Ovde se nastavlja prolaz iz prvog prompta i scena sa ogledalom sa table od šest kadrova.
+U poslednjem vozu prepoznaje kaput iz vizije. Da bi se probio do njega, dodiruje putnike jednog po jednog i svako od njih vidi prazan vagon i svoju stanicu. Prvi put to radi namerno. Odraz i senka u staklu rade stvari koje on još nije uradio. Ovde se nastavlja prolaz iz prvog prompta i scena sa ogledalom sa table od šest kadrova.
 
 | Element | Izbor |
 |---|---|
-| **Likovi** | Erā, njegov odraz (tretira se kao zaseban lik), čovek u mantilu, putnici bez lica |
+| **Likovi** | Erā, njegov odraz (tretira se kao zaseban lik), čovek u kaputu, putnici bez lica |
 | **Tempo** | Hipnotičan. Ritam šina je ritam montaže, a rez pada na svaki četvrti udar |
 | **Kamera** | Glavni kadar je uvek odraz. Erā je u prvom planu, mutan i okrenut leđima |
 | **Prelazi** | Kroz staklo: prozor voza postaje izlog, izlog postaje ogledalo u kupatilu |
 | **Pozadine** | Vagon, prazan peron, prolaz sa izlogom, kupatilo sa ispranim pločicama |
-| **Zvuk** | Dva sloja istog prostora. Zvuk iz odraza dolazi četiri takta ranije |
+| **Zvuk** | Dva sloja istog prostora. Zvuk iz odraza dolazi pre pravog |
 | **Ključna linija** | `JP: なんで、先に笑ってるんだ。 \| EN: Nande, saki ni waratterun da. \| SR: Zašto se smeješ pre mene?` |
 | **Kraj** | Odraz podiže papir. U stvarnom vagonu Erine ruke su prazne |
 
 ## Epizoda 4: 名簿 (*Meibo*, „Spisak")
 
-**Trajanje:** 20:30 · **Faza:** sumnjivac
+**Trajanje:** 20:30 · **Faza:** osvetnik
 
-Vraća se u firmu za ankete i nalazi spisak starijih ljudi sa kućnom gotovinom. Kod trojice sa spiska već je provaljeno. Pored svakog imena stoji inicijal anketara. Mnogi inicijali su njegovi.
+Vraća se u firmu za ankete i nalazi spisak starijih ljudi. Pored svakog imena piše gde stoji novac. Kod trojice je već provaljeno. Da bi došao do ostalih, uhvati staricu za ruku i ona u njemu vidi svog unuka. Pusti ga unutra i skuva mu čaj. To je najnežnija scena u seriji i ujedno prva prava prevara. Na izlazu se rukuje sa Sakakijem, a Sakakijev diktafon sve vreme snima.
 
 | Element | Izbor |
 |---|---|
@@ -94,26 +95,26 @@ Vraća se u firmu za ankete i nalazi spisak starijih ljudi sa kućnom gotovinom.
 
 ## Epizoda 5: 証人 (*Shōnin*, „Svedok")
 
-**Trajanje:** 19:00 · **Faza:** sumnjivac
+**Trajanje:** 19:00 · **Faza:** osvetnik
 
-Morinaga ima svedoka koji je te noći video Eru u prolazu. Svedok je Yū. Erā mu dodirom uzima četiri minuta da bi sačuvao alibi i time uništava jedino prijateljstvo koje ima.
+Morinaga ima svedoka koji je one noći video Eru kako u prolazu uzima novac. Svedok je Yū. Erā ga uhvati za ruku i pokaže mu drugu noć, u kojoj je na vreme otišao kući. Yū posle toga iskreno svedoči laž. Ali kad Erā pusti ruku, Yū u sebi nosi obe noći i zna koja nije njegova.
 
 | Element | Izbor |
 |---|---|
 | **Likovi** | Erā, Yū, Morinaga, drugi glas sa kasete |
-| **Tempo** | Pravo vreme. Četiri minuta u sredini epizode idu bez reza |
+| **Tempo** | Dodir u sredini epizode traje ceo, u jednom kadru, bez reza |
 | **Kamera** | Dug kadar iz ruke kroz prodavnicu. Posle dodira kamera se vraća na stativ |
-| **Prelazi** | Nadzorna kamera: isti prostor u crno-beloj slici koja kasni |
+| **Prelazi** | Nadzorna kamera: isti prostor crno-belo. Tu se vidi samo Erā koji nekoga drži za ruku i ćuti |
 | **Pozadine** | Noćna prodavnica, magacin iza nje, stanica policije |
-| **Zvuk** | Zvono na vratima prodavnice. Posle dodira i dalje zvoni, ali Yū ga više ne čuje |
+| **Zvuk** | Zvono na vratima prodavnice. U lažnoj noći zvoni tiše nego u pravoj, i po tome ih razlikujemo |
 | **Ključna linija** | `JP: 見たって言えば、見たことになる。 \| EN: Mita tte ieba, mita koto ni naru. \| SR: Ako kažeš da si video, onda si video.` |
-| **Kraj** | Yū ga dočekuje kao nepoznatog kupca: 「いらっしゃいませ」 (*Irasshaimase*, „Dobro došli") |
+| **Kraj** | Yū ga dočekuje kao nepoznatog kupca: 「いらっしゃいませ」 (*Irasshaimase*, „Dobro došli"). Ruke drži iza leđa |
 
 ## Epizoda 6: 左右対称 (*Sayū taishō*, „Simetrija")
 
-**Trajanje:** 18:30 · **Faza:** sumnjivac → saučesnik
+**Trajanje:** 18:30 · **Faza:** osvetnik → zli lik
 
-Cela epizoda u jednoj prostoriji. Sakaki poziva Eru na razgovor, pušta mu traku iz one noći i nudi posao. Dva čoveka, jedan sto, dva diktafona.
+Skoro cela epizoda je u jednoj prostoriji. Sakaki pušta traku sa rukovanja, na kojoj se čuje ono što se stvarno desilo, i nudi mu posao: on zna gde je novac, a Erā zna kako da mu ga ljudi sami daju. Erā prihvati čaj. Onda mu uzme sve. Na kraju se vizija iz prve epizode desi stvarno, kadar po kadar.
 
 | Element | Izbor |
 |---|---|
@@ -121,43 +122,43 @@ Cela epizoda u jednoj prostoriji. Sakaki poziva Eru na razgovor, pušta mu traku
 | **Tempo** | Pozorišni. Napetost raste time što se kadrovi produžavaju, ne skraćuju |
 | **Kamera** | Osa se prelazi tačno jednom, u 12. minutu, kad Erā prihvati čaj |
 | **Prelazi** | Nema ih. Vreme se meri nivoom čaja u šolji |
-| **Pozadine** | Savršeno simetrična prostorija. Jedan predmet je pomeren, a gledalac traži koji |
+| **Pozadine** | Savršeno simetrična prostorija. Jedan predmet je pomeren, a gledalac traži koji. Zatim hodnik iz vizije |
 | **Zvuk** | Dva kasetofona koja nisu usklađena. U 17. minutu se poklope |
 | **Ključna linija** | `JP: 右と左、どっちが先に嘘をつく？ \| EN: Migi to hidari, dotchi ga saki ni uso o tsuku? \| SR: Desno i levo: ko će prvi da slaže?` |
-| **Kraj** | Na traci iz stana Erā čuje sebe kako siluetu na vratima **pušta da ode** |
+| **Kraj** | Erā stoji u hodniku i ne pomera se. Njegova senka stigne Sakakija i spusti mu ruku na leđa. Ovog puta Erā zna šta radi |
 
 ## Epizoda 7: 筆跡 (*Hisseki*, „Rukopis")
 
-**Trajanje:** 21:30 · **Faza:** saučesnik
+**Trajanje:** 21:30 · **Faza:** zli lik
 
-Morinaga poredi obrazac i Erinu izjavu. Erā preslušava sve kasete redom. Prolaz iz prve epizode gledamo ponovo, ovog puta ceo: čekao je da mu isplate bakinu adresu.
+Erā drži firmu, spisak i Sakakija koji više ne zna gde je. Kroz grad prolazi kao da je prazan: čuvar vidi kolegu, službenica nadređenog, policajac nikoga. Morinaga ne gleda u njega, nego u papir, i poredi obrazac sa njegovom izjavom. Erā preslušava sve kasete redom. Prolaz iz prve epizode gledamo ponovo, ovog puta ceo: čekao je da mu isplate rubriku u kojoj piše gde stoji kutija.
 
 | Element | Izbor |
 |---|---|
-| **Likovi** | Erā, drugi glas, Morinaga, baka (glas) |
+| **Likovi** | Erā, drugi glas, Morinaga, Sakaki (slomljen), baka (glas) |
 | **Tempo** | Ubrzava kao traka koja se odmotava. Poslednja tri minuta su potpuno mirna |
 | **Kamera** | Ponovljeni kadrovi iz prve epizode, pomereni za jedan korak unazad da se vidi ono što je bilo van kadra |
 | **Prelazi** | Premotavanje unapred i unazad, vidljive linije na slici |
-| **Pozadine** | Prolaz, soba prekrivena kasetama, sala za ispitivanje |
+| **Pozadine** | Grad u podne, prolaz, soba prekrivena kasetama, sala za ispitivanje |
 | **Zvuk** | Drugi glas se postepeno ubrzava do normalne brzine i postaje Erin |
 | **Ključna linija** | `JP: これ、……俺の字だ。 \| EN: Kore, …ore no ji da. \| SR: Ovo je… moj rukopis.` |
-| **Kraj** | Ne može više da se seti bakinog lica. Ostalo mu je jedno sećanje |
+| **Kraj** | Zna ko je kriv i ne staje. Lepih sećanja više nema, pa ljudima može da pokaže samo strah. Ostalo mu je jedno: baka na vratima |
 
 ## Epizoda 8: おかえり (*Okaeri*, „Dobro došao kući")
 
-**Trajanje:** 22:00 · **Faza:** saučesnik
+**Trajanje:** 22:00 · **Faza:** zli lik
 
-Ogledalo prve epizode. Sakaki kreće ka stanu poslednje starice sa spiska. Erā može da ga zaustavi moći i izgubi poslednje sećanje na baku, ili da preda traku i prizna svoj deo. Ovog puta stiže na vreme.
+Ogledalo prve epizode, samo što je sad on onaj koji dolazi. Na spisku je ostala jedna starica, sa kutijom ispod prozora. Morinaga čeka u stanu sa uključenom trakom. Erā može da potroši poslednje sećanje i prođe i kroz ta vrata, ili da pusti ruku i prvi put ostane sam sa onim što je uradio.
 
 | Element | Izbor |
 |---|---|
 | **Likovi** | Svi. Baka prvi put sa licem |
 | **Tempo** | Raspored kadrova iz prve epizode, obrnut |
 | **Kamera** | Kamera ulazi u stan pre njega i čeka ga |
-| **Prelazi** | Prvo pravo pretapanje u seriji |
+| **Prelazi** | Prvo pretapanje kroz toplu žutu u celoj seriji |
 | **Pozadine** | Isti prostori kao u prvoj epizodi, ali po danu |
 | **Zvuk** | Tišina iz prve epizode dobija ono što joj je falilo: pesmu iz druge epizode |
 | **Ključna linija** | `JP: おかえり。 \| EN: Okaeri. \| SR: Dobro došao kući.` |
-| **Kraj** | Sat na ruci prelazi na 7:09. Ne vidimo da li je on otvorio vrata ili ih je neko otvorio njemu |
+| **Kraj** `[RADNI IZBOR]` | Staricu pusti. Vrati se u svoju praznu sobu i stavi dlan na sopstveno lice. Vidimo ono što on vidi: baku na vratima, sa licem, i ona kaže 「おかえり」. Zatim isti kadar sa Morinagine trake: kleči sam pored prazne kutije i nekome se smeši |
 
-**Zašto kraj ostaje delimično otvoren:** krivica je razrešena, postoji traka i priznanje. Otvoreno ostaje samo da li Erā još pamti kome se vraća.
+**Zašto kraj ostaje delimično otvoren:** krivica je razrešena, postoji traka i priznanje. Otvoreno ostaje samo jedno: hoće li Erā ikada da skloni ruku sa lica.

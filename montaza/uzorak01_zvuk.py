@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""ERĀ · uzorak 01 · VERZIJA 2 — miks zvuka (48 kHz stereo).
+"""ERĀ · uzorak 01 · VERZIJA 3 — miks zvuka (48 kHz stereo).
 
-Ulazi: cues.json (iz montaže, sa listom događaja), A/B/C/D.mp4, vo1-3.wav, boom.mp3, subhit.mp3,
+Ulazi: cues.json (iz montaže, sa listom događaja), A/B/C.mp4, vo1-3.wav, sapat.wav, boom.mp3, subhit.mp3,
        glitch1.mp3, static.mp3
+sapat.wav je sintetičko 「見ろ。」: pyopenjtalk-plus, glas „Mei" (Nagoya Institute of Technology, CC BY 3.0),
+ovde pretvoren u šapat i spušten. To nije Erin glas, nego ono drugo u njemu.
 Izlaz: mix.wav i subs.json (vremena titlova usklađena sa glasom).
 Svaki glitch, udar i mrak iz slike ima svoj zvuk u istom kadru. Muzike nema: napetost prave
-srce, prigušeni zvuk sećanja i gudački klaster koji se penje kroz preobražaj.
+srce, prazna kutija, hladna vizija i gudački klaster koji se penje kroz preobražaj.
 """
 import json
 import subprocess
@@ -105,28 +107,29 @@ v1, v2, v3 = load("vo1.wav"), load("vo2.wav"), load("vo3.wav")
 put(load("A.mp4", 0.9, 6.10, 1.28), C["vrata"], 12, 0.3, 0.04)
 put(load("A.mp4", 6.0833, 9.12, 1.22), C["prag"], 9)
 put(load("A.mp4", 9.0833, 11.75), C["soba"], 13, 0.03, 0.2)
-put(load("B.mp4", 1.1, 3.6, 1.3), C["oci"], 12, 0.05, 0.02)
+put(load("B.mp4", 1.1, 3.1, 1.3), C["oci"], 12, 0.05, 0.02)
 put(load("C.mp4", 4.55, 8.7, 1.25), C["slom"], -2, 0.03, 0.10)
 put(load("C.mp4", 9.2, 10.0), C["prelom"], -4, 0.02, 0.05)
 put(load("C.mp4", 10.0, 15.0, 1.22), C["osmeh"], -9, 0.05, 0.05)
 
 # ---------- kiša i sijalica ----------
-D0 = C["oci"] + 47 / 24                                    # trenutak kad se svetlo ugasi
+D0, KU = C["mrak1"], C["kutija"]                           # gasi se svetlo / pogled je stigao do kutije
 rain = sum_(BLACK, 300, 7000)
-pts = [(0, 1), (C["prag"], .9), (C["soba"], .62), (C["oci"], .5), (D0 - .02, .42), (D0, .05), (C["senka"], .05),
+pts = [(0, 1), (C["prag"], .9), (C["soba"], .62), (C["oci"], .5), (C["ka_kutiji"], .45), (KU - .02, .5), (KU, .06),
+       (C["puna"], .05), (C["mandarine"] - .02, .05), (C["mandarine"], .26), (D0 - .02, .30), (D0, .05), (C["senka"], .05),
        (C["senka"] + .3, .22), (C["klek"], .30), (C["ruke"], .24), (C["stop_kadar"], .24), (C["stop_kadar"] + .01, 0),
-       (C["slom"], 0), (C["slom"] + .04, .34), (C["secanje"] - .3, .30), (C["secanje"], 0), (C["satovi"], 0),
-       (C["satovi"] + .05, .10), (C["kartica2"], .10), (C["kartica2"] + .01, 0), (C["dlan"], .12), (C["prelom"], .30),
+       (C["slom"], 0), (C["slom"] + .04, .34), (C["vizija"] - .3, .30), (C["vizija"], 0), (C["dlan"] - .01, 0),
+       (C["dlan"], .10), (C["kartica2"], .12), (C["kartica2"] + .01, 0), (C["prelom"] - .01, 0), (C["prelom"], .30),
        (C["okret"], .22), (C["osmeh"], .26), (C["trzaj"], .30), (C["cerenje"] - .01, .30), (C["cerenje"], 0), (BLACK, 0)]
 r = rain * env(pts, BLACK)
 r[int(C["soba"] * SR):] = filt(r[int(C["soba"] * SR):], 0, 2600)          # unutra je kiša iza stakla
 put(r * .034, 0, 0, .4, .003)
 hum = tone(BLACK, 100, None, ((1, .5), (2, 1), (3, .35), (6, .18), (9, .07)))
-hv = [(0, .5), (C["soba"], .7), (C["oci"], 1.0), (D0 - .01, 1.7), (D0, 0), (C["senka"], 0), (C["senka"] + .01, 1.6),
-      (C["bljesak"], 1.0), (C["klek"], 1.2), (C["stop_kadar"], 1.0), (C["stop_kadar"] + .01, 0), (C["slom"], 0),
-      (C["slom"] + .02, 1.1), (C["secanje"] - .02, 1.4), (C["secanje"], 0), (C["satovi"], 0), (C["satovi"] + .02, 1.0),
-      (C["kartica2"], 1), (C["kartica2"] + .01, 0), (C["dlan"], .5), (C["okret"], 1.4), (C["osmeh"], 1.3),
-      (C["cerenje"] - .01, 1.9), (C["cerenje"], 0), (BLACK, 0)]
+hv = [(0, .5), (C["soba"], .7), (C["oci"], 1.0), (KU - .01, 1.4), (KU, .5), (C["puna"], .5), (C["mandarine"], .9),
+      (D0 - .01, 1.7), (D0, 0), (C["senka"], 0), (C["senka"] + .01, 1.6), (C["bljesak"], 1.0), (C["klek"], 1.2),
+      (C["stop_kadar"], 1.0), (C["stop_kadar"] + .01, 0), (C["slom"], 0), (C["slom"] + .02, 1.1), (C["vizija"] - .02, 1.4),
+      (C["vizija"], 0), (C["dlan"] - .01, 0), (C["dlan"], 1.5), (C["kartica2"], 1.7), (C["kartica2"] + .01, 0),
+      (C["prelom"], .4), (C["okret"], 1.4), (C["osmeh"], 1.3), (C["cerenje"] - .01, 1.9), (C["cerenje"], 0), (BLACK, 0)]
 hu = hum * env(hv, BLACK)
 for t, vr, j in EV:                                        # svaki mrak u slici je i mrak u struji
     if vr == "mrak" and t > C["okret"]:
@@ -193,6 +196,42 @@ def unazad(t, d, db):
     put(a * .5 + tone(d, 70, 420) * env([(0, 0), (d, .5)], d) ** 2, t - d, db, .05, .004)
 
 
+def drvo(t, db, f=210, d=.16):
+    """Kucanje u staru dasku."""
+    a = tone(d, f, f * .8, ((1, 1), (2.76, .5), (5.4, .22))) * env([(0, 1), (.03, .35), (d, 0)], d)
+    put(a + sum_(d, 400, 3500) * env([(0, .5), (.012, .06), (d, 0)], d), t, db, .001, .04)
+
+
+def novcic(t, db):
+    d = 1.3
+    a = tone(d, 4180, None, ((1, 1), (1.47, .6), (2.09, .35))) * env([(0, 1), (.05, .4), (.5, .1), (d, 0)], d)
+    put(a, t, db, .001, .1)
+
+
+def struganje(t0, d, db, f0=90, f1=420):
+    """Senka klizi: suv šum i nizak ton koji se zateže."""
+    n = int(d * SR)
+    z_ = sum_(d, 500, 5200) * (.35 + .65 * np.abs(filt(rng.normal(0, 1, (n, 2)).astype(np.float32), 0, 22) * 9).clip(0, 1))
+    o = env([(0, 0), (d * .3, .35), (d * .96, 1), (d, 0)], d)
+    put(z_ * o * .5 + tone(d, f0, f1, ((1, 1), (1.06, .8), (2.1, .3))) * o ** 1.5 * .9, t0, db, .02, .004)
+
+
+def sapat(a, seed=3):
+    """Glas u šapat: glasu se oduzme ton, ostane samo dah u istom obliku usta."""
+    n, h = 1024, 256
+    w = np.hanning(n)[:, None]
+    x = np.concatenate([np.zeros((n, 2)), a, np.zeros((n, 2))])
+    s_ = np.random.default_rng(seed).normal(0, 1, x.shape)
+    o = np.zeros_like(x)
+    for i in range(0, len(x) - n, h):
+        A = np.abs(np.fft.rfft(x[i:i + n] * w, axis=0))
+        kk = np.ones(9) / 9
+        A = np.stack([np.convolve(A[:, c], kk, "same") for c in (0, 1)], -1)
+        B = np.fft.rfft(s_[i:i + n] * w, axis=0)
+        o[i:i + n] += np.fft.irfft(A * np.exp(1j * np.angle(B)), n, axis=0) * w
+    return filt(o[n:n + len(a)].astype(np.float32), 250, 7500)
+
+
 def klaster(t0, t1, f0, f1, db, oblik):
     """Gudači koji klize jedan ka drugom: 14 glasova, svaki sa svojim treperenjem."""
     d = t1 - t0
@@ -231,6 +270,27 @@ for t, vr, j in EV:
         put(sum_(.35, 900, 9000) * env([(0, 1), (.04, .35), (.12, .6), (.35, 0)], .35), t, -28, .001, .1)
         for k in range(5):                                 # mandarine se kotrljaju
             put(tone(.07, 190 - 14 * k, 120) * env([(0, 1), (.07, 0)], .07), t + .16 + .12 * k + .02 * k * k, -19 - 3 * k, .002, .02)
+    elif vr == "polet":                                    # pogled jurne ka kutiji
+        unazad(C["kutija"], C["kutija"] - t + .25, -11)
+    elif vr == "kotrlja":
+        for k in range(9):
+            tk = t + .05 + .5 * (k / 9) ** 1.0 + .012 * k * k * .35
+            put(tone(.09, 120 - 4 * k, 80) * env([(0, 1), (.09, 0)], .09), tk, -21 + .6 * k, .002, .03)
+        put(sum_(.75, 120, 900) * env([(0, .2), (.5, 1), (.72, .6), (.75, 0)], .75), t, -35, .02, .01)
+    elif vr == "tok":                                      # mandarina udari u praznu kutiju, pa odjek
+        drvo(t, -11, 150, .3)
+        put(room(tone(.5, 98, 90) * env([(0, 1), (.5, 0)], .5), .9, .05), t, -19, .002, .2)
+    elif vr == "drvo":                                     # zgrabi kutiju; daske zvecnu dok mu se ruke tresu
+        drvo(t, -12, 190, .2)
+        for k in range(15):
+            drvo(t + .16 + k * .083 + rng.uniform(-.014, .014), -30 + .45 * k, 300 + 60 * rng.random(), .05)
+    elif vr == "senka_puzi":
+        struganje(t, j, -20)
+    elif vr == "puzi":
+        struganje(t, j, -23, 60, 180)
+    elif vr == "oko_pali":                                 # svako crveno oko je jedan ubod
+        f = 620 * 2 ** (j * .9)
+        put(tone(.7, f, f * .985, ((1, 1), (1.059, .9), (2.12, .4), (3.3, .2))) * env([(0, 1), (.08, .5), (.7, 0)], .7), t, -29, .003, .2)
     elif vr == "dodir":
         put(tone(1.1, 92, 30) * env([(0, 1), (.2, .7), (1.1, 0)], 1.1), t, -13 + 4 * min(j, 1.2), .002, .3)
         kap(t + .02, -21 + 5 * min(j, 1.2), .8)
@@ -240,21 +300,30 @@ for t, vr, j in EV:
         put(sum_(.09, 120, 3200) * env([(0, 1), (.012, .35), (.09, 0)], .09), t, -14 + 3 * j, .001, .04)
         put(tone(.35, 58, 44) * env([(0, 1), (.35, 0)], .35), t, -11, .002, .1)
 
-# srce: počinje u licu, ubrzava, staje kad se svetlo ugasi
-t, g = C["soba"] + 1.3, .80
-while t < D0 - .1:
-    srce(t, -19 + 7 * (t - C["soba"]) / (D0 - C["soba"]))
+# srce: počinje na pragu sobe, stane kad ugleda kutiju, pa krene brže
+t, g = C["soba"] + 1.2, .62
+while t < C["ka_kutiji"] + .2:
+    srce(t, -17)
     t += g
-    g *= .90
+    g *= .9
+for t in (KU + .62, KU + 1.18, C["nema_nicega"] + .32, C["oko1"] + .12, C["oko1"] + .46, C["mandarina"] + 1.2, C["mandarina"] + 1.62):
+    srce(t, -12)
 for k in range(3):
-    srce(C["oko"] + .1 + k * .42, -13)
-unazad(D0, 1.1, -19)
+    srce(C["oko2"] + .1 + k * .40, -12)
+unazad(D0, .8, -20)
+
+# kutija: svet se utiša, ostane zvono u ušima
+rk = C["mandarine"] - KU
+put(tone(rk, 3950, None, ((1, 1), (1.012, .7))) * env([(0, 1.4), (.5, .7), (C["puna"] - KU, .5), (C["puna"] - KU + .01, .1),
+    (C["nema"] - KU, .1), (C["nema_nicega"] - KU, 1.2), (rk, 1.5)], rk) * .0075, KU, 0, .002, .01)
+novcic(C["nema_nicega"] + .10, -27)
+klaster(C["nema_nicega"], C["mandarine"], 150, 300, -17, [(0, .15), (C["oko1"] - C["nema_nicega"], .6), (C["mandarine"] - C["nema_nicega"], 1.3)])
 
 # zvono u ušima posle prizora
 r0, r1 = C["senka"], C["stop_kadar"]
 ring = tone(r1 - r0, 3950, None, ((1, 1), (1.012, .7)))
 put(ring * env([(0, 0), (.35, 1), (4, .5), (r1 - r0 - .4, .45), (r1 - r0, 1.2)], r1 - r0) * .0070, r0, 0, .02, .003)
-klaster(C["senka"], C["ruke"], 180, 120, -15, [(0, .9), (1.5, .55), (C["oko"] - C["senka"], .9), (C["klek"] - C["senka"], .35),
+klaster(C["senka"], C["ruke"], 180, 120, -15, [(0, .9), (1.5, .55), (C["oko2"] - C["senka"], .9), (C["klek"] - C["senka"], .35),
                                               (C["ruke"] - C["senka"], .1)])
 for k, dt in enumerate((1.3, 2.35, 4.6, 7.6, 8.7, 9.6, 10.5)):                 # slavina
     if C["senka"] + dt < C["stop_kadar"] - .1:
@@ -278,38 +347,64 @@ def toplo(t0, t1, db):
     put(filt(sum_(d, 60, 2200), 0, 1800) * .06, t0, db + 2, .05, .05)
 
 
-toplo(C["bljesak"], C["saka"], -22)
-unazad(C["secanje"] + .15, .9, -14)
-toplo(C["secanje"], C["shvata"], -21)
-toplo(C["hodnik"], C["satovi"], -20)
-put(traka_(load("D.mp4", 0.2, 5.0)), C["secanje"], 4, .1, .1)
-hd = C["satovi"] - C["hodnik"]
-put(traka_(load("D.mp4", 4.75, 11.7, 2.0))[:int(hd * SR)], C["hodnik"], 4, .05, .05)
-sub = tone(hd, 58, 29, ((1, 1), (2, .25)))
-put(sub * env([(0, .1), (hd * .6, .6), (hd, 1)], hd) * .26, C["hodnik"], 0, .1, .003)
-obr = room(filt(v1[:int(1.5 * SR)][::-1].copy(), 200, 1800), .8, .05)          # njegovo „tadaima" unazad
-put(rms_to(obr, -31), C["hodnik"] + .5, 0, .1, .1)
+toplo(C["puna"], C["nema"], -20)                            # puna kutija: toplo, listaju se novčanice
+for k in range(16):
+    put(sum_(.035, 1400, 7000) * env([(0, 1), (.035, 0)], .035), C["puna"] + .10 + .048 * k, -36 + 4 * np.sin(k * 1.7), .001, .02)
+toplo(C["bljesak"], C["oko2"], -22)
 
-# ---------- satovi ----------
-def tick():
-    t = np.arange(int(.05 * SR)) / SR
-    a = np.sin(2 * np.pi * 2300 * t) * np.exp(-t * 160) + .5 * np.sin(2 * np.pi * 5200 * t) * np.exp(-t * 260)
-    return np.stack([a, a], -1).astype(np.float32)
+# ---------- vizija: hladno, bez šuma trake; hodnik zuji, senka klizi ----------
+VI, KA, CO, SV, PO = C["vizija"], C["kartica1"], C["covek"], C["sta_vidi"], C["povratak"]
+unazad(VI + .05, .9, -13)
+dv = KA - VI
+put(tone(dv, 120, None, ((1, .6), (2, 1), (5, .3), (9, .12))) * env([(0, .4), (.4, 1), (dv - .3, 1.2), (dv, .2)], dv) * .010, VI, 0, .05, .003)
+put(filt(sum_(dv, 90, 700), 0, 500) * env([(0, 1), (dv, .5)], dv) * .020, VI, 0, .1, .003)
+put(tone(dv, 34, 52, ((1, 1), (2, .4))) * env([(0, .1), (1.5, .5), (dv, 1)], dv), VI, -17, .1, .003)
+klaster(VI + .5, KA, 90, 340, -15, [(0, 0), (C["miruje"] - VI - .5, .5), (C["senka_ruka"] - VI, .55), (dv - .5, 1.3)])
+srce(C["miruje"] + .06, -11, 48)
 
+rec = load("sapat.wav")
+g_ = np.flatnonzero(np.abs(rec[:, 0]) > .02 * np.abs(rec).max())
+rec = rec[max(0, g_[0] - 400):g_[-1] + 1500]
+sap = sapat(brzina(rec, .84))
+dub = filt(brzina(rec, .60), 60, 2600)
 
-for k in range(8):
-    t = C["satovi"] + .08 + k * .25
-    if t < C["kartica2"] - .05:
-        put(tick(), t, -13 if t < C["skok_4min"] else -8)
-for dt in (.06, .28):
-    put(tone(.16, 1960, None, ((1, 1), (3, .3))), C["skok_4min"] + dt, -29, .002, .01)
+# čovek: signal se raspada, dah se zaglavi u petlji
+dc = SV - CO
+put(tone(dc, 58, 40, ((1, 1), (2, .5), (3, .3))) * env([(0, .6), (dc, 1)], dc), CO, -18, .01, .01)
+k, t = 0, CO
+dah = sum_(.4, 500, 3200) * env([(0, 0), (.25, 1), (.4, 0)], .4)
+while t < SV - .03:
+    ln = .115 - .0035 * k
+    put(dah[int(.08 * SR):int((.08 + ln * .7) * SR)] if k % 3 else krckanje(ln * .8, .5), t, -27 + .35 * k if k % 3 else -25, .002, .01)
+    t += ln
+    k += 1
+unazad(SV, .8, -13)
+klaster(CO, SV, 300, 520, -17, [(0, .4), (dc, 1)])
 
-# ---------- otkriće ----------
-dd = C["prelom"] - C["dlan"]
+# ono što on vidi: voda, prazan prostor, šapat iz svih vrata
+ds_ = PO - SV
+put(filt(sum_(ds_, 60, 900), 0, 700) * (1 + .5 * np.sin(np.arange(int(ds_ * SR)) / SR * 2 * np.pi * 1.7))[:, None], SV, -33, .01, .003)
+put(tone(ds_, 41, 73, ((1, 1), (2, .5), (3, .2))) * env([(0, .3), (ds_, 1.1)], ds_), SV, -15, .01, .003)
+for n, dt in enumerate((.25, .62, .93, 1.2, 1.42, 1.62, 1.80, 1.96, 2.10, 2.22)):
+    if SV + dt < PO - .1:
+        a = rms_to(sapat(brzina(rec, .8 + .06 * (n % 4)), 10 + n), -33 + 1.0 * n)
+        p = .5 + .42 * np.sin(n * 2.4)
+        put(room(a * np.array([1 - p, p], np.float32) * 1.5, .8, .07), SV + dt, 0, .01, .05)
+klaster(SV, PO, 210, 1250, -10, [(0, .25), (ds_ * .5, .5), (ds_, 1.6)])
+for k in range(5):
+    kap(SV + .1 + .47 * k, -29, .7 + .12 * k)
+
+# rez: tišina, samo njegov dah
+mix[int(PO * SR):int((C["dlan"]) * SR)] *= .05
+put(tone(.38, 3950, None, ((1, 1), (1.012, .7))) * .010, PO, 0, .001, .05)
+udah(PO + .22, 1.6, .36)
+
+# ---------- senka njegove šake ----------
+dd = C["kartica2"] - C["dlan"]
 zv = sum(k * tone(dd, f) for f, k in ((220, 1), (221.7, .9), (331, .5), (557, .3), (558.4, .3), (898, .14)))
 put(zv * env([(0, 1), (.4, .7), (dd, .9)], dd), C["dlan"], -27, .004, .02)
 t, g = C["dlan"] + .3, .62
-while t < C["prelom"] - .05:
+while t < C["kartica2"] - .05:
     srce(t, -14 + 3 * (t - C["dlan"]) / dd, 58)
     t += g
     g *= .90
@@ -365,10 +460,14 @@ def duck(a, b, db, ramp=.12):
 
 duck(t1 + .1, t1 + 1.5, -4)
 duck(t2 + 1.0, t2 + 2.5, -4)
-duck(t3 + 2.0, t3 + 5.6, -7)
+duck(C["slom"] + .40, C["slom"] + 1.75, -8)
+duck(KA + .09, KA + .60, -6, .03)
+duck(t3 + 2.0, t3 + 5.6, -9)
 put(room(rms_to(v1[:int(1.5 * SR)], -23), .55, .037), t1, 0, .02, .1)
 put(room(rms_to(v2[:int(2.52 * SR)], -22), .5, .04), t2, 0, .02, .02)
-put(room(rms_to(v2[int(3.05 * SR):], -26), .4), C["slom"] + .35, 0)
+put(room(rms_to(v2[int(3.05 * SR):], -21.5), .4), C["slom"] + .35, 0)
+put(room(rms_to(sap, -14), .6, .05), KA + .10, 0, .005, .1)        # šapat preko kartice
+put(room(rms_to(dub, -19), .4, .06), KA + .10, 0, .005, .1)
 put(room(rms_to(v3, -20.5), .22, .019), t3, 0)
 # ispod izgovorene rečenice ide isti glas, oktavu niže i malo kasni
 put(filt(brzina(rms_to(v3[int(1.95 * SR):], -29), .97), 0, 1400), t3 + 1.98, 0, .05, .05)
