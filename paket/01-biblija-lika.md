@@ -83,6 +83,7 @@ Kiša je padala. Ali četiri minuta je stajao u prolazu i čekao da mu isplate o
 
 | Pravilo | Kako radi |
 |---|---|
+| **Otkriće** | Prva epizoda. Dok kleči pred senkom na zidu, iskoči mu sećanje: hodnik, leđa u crnom kaputu, njegova šaka na njima. Tek tada shvati da četiri minuta fale **zbog tog dodira** |
 | **Okidač** | Dodir preko odeće ili kože, najmanje jednu sekundu |
 | **Dejstvo** | Dodirnuta osoba izgubi četiri minuta: vidi ono što je bilo ili tek dolazi, a svet oko nje ide dalje |
 | **Cena** | Erā svaki put zauvek izgubi četiri minuta **svojih uspomena na baku** |
@@ -126,7 +127,7 @@ Sakakijevo pravilo: ne krade od ljudi, samo ih pita. Oni mu sami kažu.
 
 | Lik | Uloga | Funkcija u priči | Vizuelni ključ |
 |---|---|---|---|
-| **江良 千代** (Era Chiyo), 74 | Baka | Ne vidimo joj lice do 8. epizode. Prisutna je kao senka, šal, šolja i glas na traci | Topla isprana žuta |
+| **江良 千代** (Era Chiyo), 74 | Baka | Ne vidimo joj lice do 8. epizode. Prisutna je kao senka, šal, šolja i glas na traci. U sobi je senka uvek **na podu**, uspravna je samo u sećanju | Topla isprana žuta |
 | **榊** (Sakaki), 34 | Arhitekta | Pokazuje Eri kako izgleda zlo koje je pristojno | Mantil, kišobran koji nikad ne otvori |
 | **守永 詩織** (Morinaga Shiori), 41 | Inspektorka | Jedina meri vreme papirom i olovkom, pa joj moć najmanje smeta | Zgužvan bež blejzer, beležnica sa kolonama |
 | **水瀬 悠** (Minase Yū), 20 | Kolega iz noćne prodavnice | Dokaz da bliskost nije zamka. Erā u to ne veruje, i to plaća Yū | Crvena kecelja, jedina čista topla boja van stana |

@@ -14,20 +14,22 @@
 | **9:30–11:30** | Noćna prodavnica. Yū mu daje mandarine kojima ističe rok | `MCU` u jednom kadru, bez reza | Crvena kecelja `#A63A2B` u beloj radnji | Zvono na vratima, frižider. `JP: おばあちゃんに。 \| EN: Obāchan ni. \| SR: Za baku.` | Neko je dobar prema njemu. On ne zna šta da radi sa tim |
 | **11:30–14:00** | Prolaz sa izlogom. Prva scena iz prompta, ali **skraćena**: ne vidimo papir | `ECU` oko u staklu → `MCU` → `OTS`. `Whip-pan` u praznu ulicu | Neon-zelena `#5CFF9D`, mokar asfalt `#1B2622` | `JP: まっすぐ見なければ、存在しない。 \| EN: Massugu minakereba, sonzai shinai. \| SR: Ako ne gledaš direktno, ne postoji.` | Zastao je. Zapamtićemo to tek u 7. epizodi |
 | **14:00–16:00** | Trči kući. Sat na ruci 7:04, sat na stanici 7:08 | `Tracking` sa strane, prvi put u epizodi. Kadrovi 4 s, pa 3, pa 2 | Kiša, žuti prozori u nizu | Koraci i kiša, prvi put sub-ton ispod | Kasni. Još mislimo da je to samo kašnjenje |
-| **16:00–18:40** | Hodnik i vrata. **Ovde ulazi uzorak 01**, produžen | `MS` → nizak ugao sa poda → `OTS` u sobu | Od tople lampe ka hladnom mraku | `JP: ただいま…… \| EN: Tadaima… \| SR: Kod kuće sam…` | Niko ne odgovara |
-| **18:40–19:35** | Slom, dva sata, osmeh, dodir na vratima | Stop-kadar, `glitch`, `low-angle`, `OTS` | Crvena samo u oku | `JP: ルールなんて、最初からなかったんだ。 \| EN: Rūru nante, saisho kara nakatta nda. \| SR: Pravila ionako nikad nisu ni postojala.` | Neko nov stoji u istom telu |
+| **16:00–17:40** | Hodnik, vrata, soba. **Ovde ulazi uzorak 01**, produžen. Svetlo se ugasi, pa varniči, pa ostane: senka bake leži preko zida | `MS` → nizak ugao sa poda → `OTS` → `slow pull-out` sa senke → `ECU` oko | Od tople lampe ka mraku, pa jedan tvrd snop žute | `JP: ただいま…… \| EN: Tadaima… \| SR: Kod kuće sam…` | Niko ne odgovara. Zatim vidimo zašto |
+| **17:40–18:40** | Slom, pa sećanje: dodirnuo je čoveka u hodniku. Dva sata, pogled na sopstveni dlan | `Stop-kadar`, pretapanje kroz belo, isti pokret tri puta, svaki put bliže | Sećanje je isprano žuto, sa nagorelim ivicama. Sve ostalo je hladno | Zvuk iz sećanja je prigušen, kao iz susednog stana | Moć je otkrio **sećanjem**, a ne trenutkom besa |
+| **18:40–19:35** | Preobražaj | `Glitch`, trzaj glave, `hold` pravo u kameru, ulazak u zenicu | Crvena samo u oku | `JP: ルールなんて、最初からなかったんだ。 \| EN: Rūru nante, saisho kara nakatta nda. \| SR: Pravila ionako nikad nisu ni postojala.` | Neko nov kleči u istoj sobi |
 | **19:35–20:00** | Mrak. Zatim samo zvuk: traka se zaustavlja | Crn ekran 5 s, naslov | Crno | Klik kasetofona. Tišina | Snimak sa početka je bio ova noć |
 
 ## Tempo epizode
 
 - Minuti 0–14: prosečno 8 s po kadru.
 - Minuti 14–16: pad sa 4 na 2 s.
-- Minuti 16–18: ponovo 7 s. Strah raste jer se slika **usporava**, a ne ubrzava.
-- Poslednji kadar: 7,5 s bez reza.
+- Minuti 16–17: oko 3 s po kadru, pa mrak od jedne sekunde pre senke.
+- Od senke do kraja: 1–3 s. Kadar duži od 3 s dobijaju samo klečanje pred senkom, kraj sećanja i osmeh.
+- Usporenih snimaka nema. Kad treba da zaboli, slika **stane**, ne razvlači se.
 
 ## Šta epizoda ne sme da uradi
 
-- Ne pokazati baku direktno, čak ni kratko. Samo senku, šal i šolju.
+- Ne pokazati bakino lice ni ranu. Vidimo senku koja leži, šal i prosut čaj. U kadru sa dlanom telo je samo tamna mrlja u dubini sobe.
 - Ne pokazati ko je bio u stanu.
-- Ne objasniti moć. Gledalac vidi dodir i posledicu, ime ne dobija.
+- Ne objasniti pravilo moći. Erā shvati **da** je dodir uzeo četiri minuta. **Kako** radi, sazna tek u drugoj epizodi.
 - Ne pokazati papir u prolazu. Ako ga pokažemo ovde, sedma epizoda nema šta da otkrije.

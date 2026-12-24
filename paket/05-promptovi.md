@@ -76,8 +76,49 @@ face in his hands. In the rain-stained mirror his reflection is already standing
 perfectly dry, hood up, watching him with a patient smile. Cold blue-green light, one flickering bulb.
 ```
 
+## Kadrovi verzije 2 (korišćeni u uzorku 01)
+
+### Baka leži, samo senka
+
+```text
+A small old Japanese apartment room at night, very low camera just above the tatami floor.
+The back wall is old stained plaster lit by one hard beam of washed-out yellow lamplight.
+On it falls one huge, sharply readable shadow: an elderly woman lying collapsed on her side, horizontal,
+round hair bun, one thin arm stretched out limp with open fingers. Beside her the shadow of a knocked-over chair.
+The woman herself is not visible, only her shadow. Foreground: tipped-over tea cup, spilled tea, brown knitted shawl.
+Cold grey-green darkness around, rainy window at the edge. No blood, no gore, no face.
+```
+
+### Sećanje na dodir
+
+```text
+A memory image: extreme close-up of a young man's open hand pressed flat between the shoulder blades
+of a tall stranger in a long black coat, seen from behind. Concentric ripples spread through the cloth
+as if the coat were dark water, and its outline doubles and slips to the left like a delayed second image.
+Corridor dissolving into overexposed washed-out yellow light, milky haze, burnt film edges, dust. No faces.
+```
+
+### Preobražaj, pravo u kameru
+
+```text
+Front view, perfectly centred and symmetrical: head and shoulders of a slim 19-year-old man in a wet dark
+charcoal hoodie, hood up, messy black hair, deep dark circles, dried tear streaks. He stares straight at the
+viewer without blinking. The smile is far too wide, clenched teeth, thin creases at the corners of the mouth,
+tiny red irises. The face is broken by analog video glitch: thin horizontal slices displaced sideways,
+and a second ghost copy of the same face slipping out to the left. One bare yellow bulb behind him. No blood, no gore.
+```
+
+### Trzaj glave
+
+```text
+Front view, hood up. His head shakes impossibly fast: five overlapping semi-transparent copies of his face
+smear sideways, each with a different expression: crying, screaming, blank, grinning far too wide.
+Only one eye stays perfectly still and sharp, wide open with a tiny glowing red iris.
+The bare bulb is dragged into horizontal streaks of light. No blood, no gore.
+```
+
 ## Šta je menjano u stilu i zašto
 
 - **„3D model preview"** natpis sa lista lika nije ulazio u promptove, jer vuče alat ka CGI izgledu.
-- **Crveno oko** se navodi kao „one red iris". Ako se napiše „glowing red eyes", alat dobije oba oka i čudovište.
+- **Crveno oko** se navodi kao „one red iris". Ako se napiše „glowing red eyes", alat dobije oba oka i čudovište. Oba oka su crvena samo u kadru gde gleda pravo u nas, i to namerno.
 - **Bez imena studija i autora** u promptu. Stil se opisuje rečima, pa ostaje svoj.

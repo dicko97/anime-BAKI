@@ -28,24 +28,24 @@
 
 **Trajanje:** 20:00 · **Faza:** žrtva
 
-Poslednji običan dan. Erā radi dva posla, baki kupuje mandarine i kasni. Prolaz, izlog, papir. Zatim vrata stana. Završava se scenom iz uzorka 01.
+Poslednji običan dan. Erā radi dva posla, baki kupuje mandarine i kasni. Prolaz, izlog, papir. Zatim vrata stana i senka na podu. Završava se scenom iz uzorka 01: sećanje na dodir, otkriće moći i preobražaj.
 
 | Element | Izbor |
 |---|---|
 | **Likovi** | Erā, baka (samo ruke, senka i glas), Yū, glas šefa magacina, silueta na vratima |
-| **Tempo** | Spor, 7–9 s po kadru. Od 16. minuta kadrovi se skraćuju, a poslednji je ponovo dug |
+| **Tempo** | Spor, 7–9 s po kadru. Od 16. minuta kadrovi se skraćuju na 1–3 s. Kad se preobražaj završi, slika stane i gleda pravo u nas |
 | **Kamera** | Statična, u visini kukova. Prvi pokret kamere u epizodi je tek kad primeti da su vrata otključana |
-| **Prelazi** | Rez na zvuk: skener, frižider, ključ. Nijedno pretapanje, jer pretapanje znači sećanje |
+| **Prelazi** | Rez na zvuk: skener, frižider, ključ. Pretapanje postoji samo jednom, kroz belo, kad iskoči sećanje na dodir |
 | **Pozadine** | Magacin, noćna prodavnica, prolaz sa izlogom, hodnik zgrade, soba |
 | **Zvuk** | Bez muzike do 14. minuta. Neon i transformator na istom tonu kao zvono u ušima posle otkrića |
 | **Ključna linija** | `JP: ただいま…… \| EN: Tadaima… \| SR: Kod kuće sam…` |
-| **Kraj** | Dodir na vratima, hodnik se deli na odraze, mrak |
+| **Kraj** | Sećanje na dodir, četiri minuta koja fale, preobražaj. Isto `Tadaima` sa početka, sad drugim glasom, pa mrak |
 
 ## Epizoda 2: 四分 (*Yon-pun*, „Četiri minuta")
 
 **Trajanje:** 19:30 · **Faza:** žrtva
 
-Policija beleži provalu i smrt od srca. Erā pokušava da objasni četiri minuta koja fale. Slučajno ponavlja dodir, na šefu koji mu ne isplaćuje smene, i shvata pravilo. Uveče ne može da se seti kakvu je pesmu baka pevušila.
+Soba je izgledala kao mesto ubistva, a policija beleži provalu i smrt od srca. Erā zna da je dodir nešto uradio, ali ne zna šta. Ponavlja ga na šefu koji mu ne isplaćuje smene i shvata pravilo. Uveče ne može da se seti kakvu je pesmu baka pevušila.
 
 | Element | Izbor |
 |---|---|
