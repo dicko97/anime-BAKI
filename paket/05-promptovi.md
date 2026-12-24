@@ -1,4 +1,4 @@
-# 8. Promptovi za slike
+# 9. Promptovi za slike
 
 Promptovi su na engleskom jer ga alati za slike bolje razumeju. Uz svaki prompt priloži list lika kao referencu, inače se lice menja od slike do slike.
 
@@ -68,7 +68,171 @@ face in his hands. In the rain-stained mirror his reflection is already standing
 perfectly dry, hood up, watching him with a patient smile. Cold blue-green light, one flickering bulb.
 ```
 
-## Kadrovi verzije 3 (korišćeni u uzorku 01)
+## Kadrovi uzorka 02: Božićno veče
+
+Likovi su opisani prema listovima koje si poslao. Ko radi alatom koji prima referentnu sliku, neka uz svaki prompt priloži i odgovarajući list.
+
+### Ulaz u tržni centar
+
+```text
+Hand-drawn 1990s Japanese television anime background painting, clean ink outlines, two-tone cel
+shading, gouache, slight film grain. Wide 16:9, eye-level camera, perfectly centred one-point
+perspective: the wide open glass entrance of a Japanese shopping mall on a snowy Christmas Eve
+night, seen from the snowy pavement outside, looking straight in. Warm golden light pours out of the
+entrance onto the snow and makes a long bright path on the wet paving in the middle of the frame.
+Inside, small and soft, a tall decorated Christmas tree. Garlands of small warm bulbs and red
+ribbons around the door frame, dark blue night above, snow on the ledges. The middle foreground
+pavement is completely empty: no people in the foreground, only a few tiny blurred silhouettes of
+shoppers far inside. Cosy, warm, happy, nostalgic. No text, no letters, no logo, no watermark.
+```
+
+### Jelka kroz tri sprata
+
+```text
+Hand-drawn 1990s Japanese television anime frame, clean ink outlines, two-tone cel shading, gouache
+painted background, slight film grain. Wide 16:9, slightly high angle: the big central hall of a
+Japanese shopping mall on Christmas Eve in the early 1990s. In the exact centre a very tall
+Christmas tree covered with hundreds of warm yellow bulbs, red and gold ornaments and a star,
+reaching up through three open floors with railings. Escalators left and right, shop windows glowing
+warm yellow, garlands with red ribbons along every railing, a glass roof with dark blue night and
+falling snow. Many small shoppers in winter coats with paper bags walk on the shiny tiled floor
+around the tree, simplified faces. Warm gold, red and pine green, cosy and happy. No readable text,
+no letters, no logo, no watermark.
+```
+
+### Brat i sestra u izlogu
+
+```text
+Hand-drawn 1990s Japanese television anime frame, clean ink outlines, two-tone cel shading, gouache
+painted background, slight film grain. Medium close shot, 16:9, INDOORS inside a shopping mall,
+camera behind a toy shop counter window: two happy children stand close together behind the glass
+and look at the toys, laughing with open mouths. On the left a 7-year-old Japanese boy: messy short
+black hair with a small cowlick, big dark grey-brown eyes, navy blue zip-up hoodie over a plain
+white t-shirt, olive green canvas backpack straps. On the right his 5-year-old sister, a head
+shorter: black chin-length bob with uneven fringe, one small red-brown hair clip, mustard-olive
+knitted cardigan over a white blouse with a round collar, both small hands on the glass. In the left
+foreground sits a plain soft white plush rabbit with long ears and black button eyes, no ribbon,
+next to it a wooden train. Background, out of focus: the bright indoor mall hall, balcony railings
+with garlands, a huge Christmas tree with warm yellow bulbs, shoppers; no street, no outdoor snow.
+Joyful, tender. No text, no letters, no logo, no watermark.
+```
+
+### Porodica pod jelkom
+
+```text
+Hand-drawn 1990s Japanese television anime frame, clean ink outlines, two-tone cel shading, gouache
+painted background, slight film grain. Medium shot, 16:9, eye level, warm golden light, indoors in a
+shopping mall on Christmas Eve: a young Japanese family of four walks toward the camera, happy.
+Left: the father, mid-thirties, short messy black hair parted in the middle, kind tired eyes, dark
+slate-blue buttoned work jacket over a grey-green sweater and white shirt collar, carrying paper
+shopping bags with presents. Next to him the mother, early thirties, black hair in a low bun with
+loose strands, teal-green knitted cardigan over a cream blouse, long brown skirt. In front of them a
+7-year-old boy with messy black hair, navy blue zip-up hoodie and olive backpack straps, laughing up
+at his 5-year-old sister with a black bob, small red-brown hair clip, mustard-olive cardigan, white
+round collar and dark grey pleated skirt; the siblings hold hands. Background, out of focus: a huge
+Christmas tree with yellow bulbs, garlands. Tender, like a remembered moment. No text, no letters,
+no logo, no watermark.
+```
+
+### Razglas
+
+```text
+Hand-drawn 1990s Japanese television anime frame, clean ink outlines, two-tone cel shading, gouache
+painted background, slight film grain. Low angle insert shot, 16:9: an old grey metal public-address
+horn loudspeaker mounted high on a mall column just under the ceiling, seen from below in the centre
+of the frame, its round dark mouth pointing at the viewer. A garland of fir branches with a red
+ribbon and small warm bulbs hangs around the bracket, one bulb is dead. Behind it, out of focus, the
+upper floors of a shopping mall with warm golden lights and a dark glass roof with snow. The mood is
+warm but something is slightly wrong. No people, no text, no letters, no logo, no watermark.
+```
+
+### Otac povuče Eru, zec ispadne
+
+```text
+Hand-drawn 1990s Japanese television anime frame, clean ink outlines, two-tone cel shading, gouache
+painted background, slight film grain, strong diagonal composition. Close insert shot at a child's
+chest height, 16:9: a man's strong hand in the cuff of a dark slate-blue jacket has just grabbed the
+small wrist of a boy in a navy blue hoodie sleeve and pulls it hard to the upper left. The boy's
+open fingers have just let go of a soft white plush rabbit with long ears and black button eyes,
+which falls through the air in the lower right of the frame. Shiny mall floor tiles far below with
+warm golden reflections, a few blurred running legs of adults in the background. No faces visible.
+Sudden urgency. No text, no letters, no logo, no watermark.
+```
+
+### Banda sa maskama zečeva
+
+```text
+Hand-drawn 1990s Japanese psychological thriller TV anime frame, clean ink outlines, two-tone cel
+shading, gouache painted background, film grain. Very low camera on the shiny tiled floor, 16:9,
+symmetrical: five tall figures in long black coats and black gloves walk side by side toward the
+viewer out of thick grey smoke in a dark shopping mall. Every one of them wears the same smooth
+glossy black rabbit mask with long upright ears, empty round white eye holes and a very wide painted
+grin with too many thin teeth. They stand still like a stage act, arms down. Behind them the black
+silhouette of a huge unlit Christmas tree and a weak red emergency light that rims their ears and
+shoulders and stretches five long rabbit-eared shadows over the floor toward the camera. Broken
+ornaments on the tiles. Uncanny, silent, terrifying. No blood, no gore, no visible weapons, no text,
+no letters, no logo, no watermark.
+```
+
+### Vođa sa megafonom
+
+```text
+Hand-drawn 1990s Japanese psychological thriller TV anime frame, clean ink outlines, two-tone cel
+shading, gouache painted background, film grain. Strong low angle, medium close-up, 16:9: the leader
+of a gang in a long black coat and black gloves holds an old grey megaphone up in front of the mouth
+of the mask. The figure wears a smooth glossy black rabbit mask with two long upright ears, one ear
+tip broken off, empty round white eye holes and a very wide painted grin with too many thin teeth.
+The head is tilted a little to the side, like a curious animal. The megaphone's dark round mouth is
+large in the foreground at the lower right. Behind: a dark mall hall, drifting grey smoke, the black
+silhouette of an unlit Christmas tree, a weak red emergency light from the left that rims the mask,
+small orange sparks in the air. Theatrical, cold, terrifying. No blood, no gore, no text, no
+letters, no logo, no watermark.
+```
+
+### Majka štiti decu
+
+```text
+Hand-drawn 1990s Japanese psychological thriller TV anime frame, clean ink outlines, two-tone cel
+shading, gouache painted background, film grain. Low camera at floor level, 16:9: a mother lies on
+the shiny tiled floor of a dark mall and shields her two children with her own body and arms,
+pressing their heads down close to her. She is a Japanese woman in her early thirties, black hair in
+a low bun with loose strands, teal-green knitted cardigan over a cream blouse; her frightened eyes
+look up past the camera. On the left under her arm a 7-year-old boy with messy black hair and a navy
+blue hoodie, olive backpack, his eyes wide open with shock, looking toward us. On the right a
+5-year-old girl with a black bob, small red-brown hair clip and mustard-olive cardigan, crying with
+eyes shut tight. Weak red emergency light from the right, thin grey smoke, broken Christmas
+ornaments and fir needles on the floor, warm lights are all gone. Protective, desperate, tender. No
+blood, no injuries, no text, no letters, no logo, no watermark.
+```
+
+### Pogled sa poda
+
+```text
+Hand-drawn 1990s Japanese psychological thriller TV anime frame, clean ink outlines, two-tone cel
+shading, film grain. Point of view of a child lying with his cheek on the floor, 16:9, camera a few
+centimetres above shiny dark mall tiles: in the middle distance a pair of heavy black boots and the
+hem of a long black coat walk past between people who lie face down in winter coats with their hands
+over their heads, unharmed. Close in the foreground on the left, sharp, a plain white plush rabbit
+with long ears and black button eyes lies on its side, looking at us. Around it broken red glass
+ornaments, fir needles, a burst paper shopping bag with an unopened present. On the glossy floor the
+reflection of the walking figure has long rabbit ears. Weak red emergency light, thin smoke near the
+floor, everything far away is blurred. Silent, dreamlike, frightening. No blood, no gore, no
+injuries, no weapons, no text, no letters, no logo, no watermark.
+```
+
+### Oko deteta
+
+```text
+Hand-drawn 1990s Japanese psychological thriller TV anime frame, clean ink outlines, two-tone cel
+shading, film grain. Extreme close-up, 16:9: one wide open eye of a frightened 7-year-old Japanese
+boy, seen from the front, filling the frame. Large dark grey-brown iris with a big round black pupil
+exactly in the centre of the image, thin short lashes, a few strands of messy black hair falling in
+from above, smooth child skin, a single tear gathering on the lower lid. Dark surroundings, a weak
+red light from the right on the skin and on the white of the eye. The pupil is plain black, without
+any reflection. Quiet, shocked. No text, no letters, no logo, no watermark.
+```
+
+## Kadrovi uzorka 01, verzija 3
 
 ### Prazna kutija
 
@@ -125,7 +289,7 @@ Its shadow is wrong: far too large, with long living fingers spread wide, reachi
 Cold olive-green darkness, blank papers, one mandarin at the edge. No face, no text.
 ```
 
-## Kadrovi verzije 2 (i dalje u uzorku 01)
+## Kadrovi uzorka 01, verzija 2
 
 ### Baka leži, samo senka
 

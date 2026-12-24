@@ -1,6 +1,43 @@
-# 6. Storyboard A: „Povratak u stan" (uzorak 01, verzija 3)
+# 6. Storyboard: „Božićno veče" (uzorak 02)
 
-Vremena su stvarna, iz montaže. Uzorak traje 62,2 s: 58,3 s radnje, 1 s potpune tišine i 2,9 s naslova.
+Prvi minut i 55 sekundi scenarija, sabijeno u 72,9 s: 68,3 s radnje, 1 s potpune tišine i 3,6 s naslova. Vremena su stvarna, iz montaže. Svi kadrovi su crteži po listovima likova, animirani u montaži.
+
+| Vreme | Shot ID & Framing | Animation Notes | Lighting & Color | Audio / SFX / VO | Narrative Beat |
+|---|---|---|---|---|---|
+| **00,0–05,4** | `BV1` · `Wide tracking` iza porodice | Četvoro likova hoda na dvojke, svako svojim korakom. Sneg u tri sloja, sijalice trepere | Topla zlatna `#F0B95A` iz ulaza, noć `#1B2A4A` | Koraci u snegu, praporci, muzička kutija počinje „Tihu noć" | Cela porodica u jednom kadru. Idu ka svetlu |
+| **05,4–08,9** | `BV2` · `Tilt-down` od zvezde do poda | Kamera klizi niz jelku kroz tri sprata | Zlatna, bordo `#8E2A22`, tamnozelena | Hol puca od žamora, melodija jača | Pamtimo ovaj prostor dok sija. Za pola minuta biće mračan |
+| **08,9–12,9** | `BV3` · `MS` iz izloga | Deca se smeju na dvojke, dah zamagli staklo | Sve toplo, beli zec je najsvetliji u kadru | `JP: うさぎさん！かわいい！ \| EN: Usagi-san! Kawaii! \| SR: Zeko! Sladak je!` Sestra, visoko i bez daha | **Zec je prvo bio nešto lepo** |
+| **12,9–17,2** | `BV4` · `MS`, porodica ide ka nama | Spor `push-in`, likovi se njišu u hodu | Jelka iza njih kao oreol | `JP: さあ、もう少ししたら、帰ろうか。 \| EN: Saa, mō sukoshi shitara, kaerō ka. \| SR: Hajde, još malo pa idemo kući.` Otac, meko | Ova slika se vraća na kraju |
+| **17,2–18,2** | `BV5` · `Low-angle` na zvučnik | Sijalice na girlandi se gase jedna po jedna | Zlatna se povlači, ostaje siva `#6B6F72` | Muzička kutija usporava, pa stane | Neko je isključio muziku |
+| **18,2–23,2** | `BV5` · `Snap zoom` u crni levak | Slika vibrira na svaki slog | Skoro crno-belo | `JP: お客様は、直ちに、館外へ、避難してください。 \| EN: O-kyakusama wa, tadachi ni, kangai e, hinan shite kudasai. \| SR: Molim sve posjetioce da odmah napuste tržni centar!` Metalno, sa krčanjem | Pristojan glas, a poruka nije |
+| **23,2–25,4** | `BV2` / `BV3` · `hold` | Kupci stoje kao na fotografiji. Rez na decu: osmesi nestanu, glave se okrenu | Ista zlatna, ali mirna | Žamor preseče. Jedan otkucaj srca | Zlo se prvo vidi na dečjem licu |
+| **25,4–29,2** | `BV6` · `Insert`, šaka i zglob | Trzaj ulevo. Beli zec isklizne iz prstiju i ostane na podu | Topli odsjaji na pločicama | `JP: エラ！置いていけ！また今度、来よう。早く！ \| EN: Era! Oite ike! Mata kondo, koyō. Hayaku! \| SR: Era, sestro, ostavite to! Doći ćemo drugi put, odmah!` Otac, brzo | Drugog puta neće biti |
+| **29,2–34,6** | `BV2` · `Wide`, isti hol | Svetla se gase sprat po sprat, pa jelka. Četiri bljeska osvetle hol, dim ulazi zdesna, upali se crveno | Zlatna → crna → crvena `#C0202A` | Prekidači padaju kao koraci, tišina, četiri pucnja, staklo | Isto mesto, za pet sekundi pakao |
+| **34,6–40,5** | `BV7` · `Low-angle`, simetrija | U mraku se pale samo oči i osmesi, jedan po jedan. Crveno otkrije pet figura. Sve glave se nagnu **u istom trenutku** | Crna, crvena ivica, bele oči | „Tiha noć" upola sporije i niže. Uz svaku masku po jedan dubok ton, a svi vratovi krcnu zajedno | Prvo osmeh, pa telo. Zečevi iz izloga su se vratili drugačiji |
+| **40,5–44,3** | `BV8` · `MCU`, vođa | Kamera se naginje sa njegovom glavom, varnice | Crvena sleva, dim `#4A4C55` | `JP: 死にたくなければ、床に伏せろ。 \| EN: Shinitaku nakereba, yuka ni fusero. \| SR: Ako niko neće da strada, lezite na pod!` Megafon, metalan odjek, bez besa | Jedno uvo maske je polomljeno. Zapamtiti |
+| **44,3–47,4** | `BV8` · `CU` osmeha | Osmeh se ne pomera dok govori. Kamera uleti u levak megafona | Zubi `#B9B4AC` na crnom | `JP: 動いたやつは、死ぬ。 \| EN: Ugoita yatsu wa, shinu. \| SR: Ko se pomjeri, biće mrtav!` | Drugi put nas glas uvuče u mrak: prvo razglas, sad on |
+| **47,4–52,5** | `BV9` · nizak `MCU`, majka i deca | Drhte sve troje. Spor ulaz ka Erinom licu | Tirkizni kardigan `#2F6B66` jedina boja koja greje | `JP: 頭を、上げちゃだめ！絶対に、だめ！ \| EN: Atama o, agecha dame! Zettai ni, dame! \| SR: Ne dižite glave! Ni slučajno!` Šapat na ivici krika. Sestra plače | Ona čuva njih, a gleda u ono što dolazi |
+| **52,5–57,8** | `BV10` · `POV` sa poda | Slika diše. Čizme prolaze, u odrazu uši na maski. Beli zec leži i gleda u nas | Mokar pod, crveni odsjaji | **Sve prigušeno**, kao pod vodom. Koraci, tup udarac, repetiranje | Igračka, čizme, odraz sa ušima. Tri zeca u jednom kadru |
+| **57,8–61,4** | `BV11` · `ECU` oko | Spor ulaz. U zenici se odražava maska | Crveno sa desne strane | `JP: これは、本当じゃない。 \| EN: Kore wa, hontō ja nai. \| SR: Ovo nije stvarno...` Misao, suvo i blizu | Prvi put odbija ono što vidi |
+| **61,4–64,8** | `BV11` · ulaz u zenicu | Maska se pretopi u **upaljenu jelku** | Iz zenice krene zlatno i osvetli dužicu | `JP: 目が、覚めるんだ。 \| EN: Me ga, sameru n da. \| SR: Probudiću se...` Muzička kutija se vraća, ispravnom brzinom | Bira šta će da vidi. Ne zna da to radi |
+| **64,8–68,3** | `BV4` · **prvi glitch** | Slika sklizne ulevo i ispod nje je porodica, cela i srećna. Među kupcima, iza sestre, stoji neko u crnom. Smeh zapne, kadar se raspadne i na tren proviri maska | Zlatna je previše čista. Trake `#5CFF9D` i crvena na ivicama | Dečji smeh koji zapinje u petlji | Seme moći. Čak i u svetu koji sam izmisli, **zec je već tu** |
+| **68,3–69,3** | Crno | `Hard cut` | `#000000` | **Potpuna tišina** | Udahnemo |
+| **69,3–72,9** | Naslov エラ → エラー | Bela slova, pa trzaj i jedna crta viška | Bela → neon-zelena | Jedna nota muzičke kutije. Zuj, pa ista nota malo razdešena | Njegovo ime plus jedna crta. Tako od Ere nastane „greška" |
+
+**Šta sam dodao uz scenario** `[RADNI IZBOR]`:
+
+1. **Beli zec u izlogu.** Sestra ga poželi pre nego što se pojave maske, a Erā ga ispusti kad ga otac povuče. Zato kasnije kostim zeca na poslu boli dvostruko.
+2. **Prvi glitch.** Scenario kaže da Erā misli „ovo nije stvarno... probudiću se". Ovde to na tri sekunde i **uradi**: sam sebi pokaže drugu stvarnost.
+3. **Neko u pozadini te lepe slike.** To je nit koja se završava u poslednjoj epizodi.
+4. **Ime.** Zove se エラ. Glitch mu doda jednu crtu i nastane エラー, „greška".
+5. **Muzika.** „Tiha noć" kao muzička kutija. Kad uđe banda, ista melodija ide upola sporije.
+6. **Deca nisu povređena u kadru.** Vidimo strah, igračku i senke, a pucanj čujemo.
+
+---
+
+# 7. Storyboard: „Povratak u stan" (uzorak 01, verzija 3)
+
+Pokriva peti i šesti čin prve epizode. Vremena su stvarna, iz montaže. Uzorak traje 62,2 s: 58,3 s radnje, 1 s potpune tišine i 2,9 s naslova.
 
 | Vreme | Shot ID & Framing | Animation Notes | Lighting & Color | Audio / SFX / VO | Narrative Beat |
 |---|---|---|---|---|---|
@@ -10,7 +47,7 @@ Vremena su stvarna, iz montaže. Uzorak traje 62,2 s: 58,3 s radnje, 1 s potpune
 | **08,4–09,8** | `B1` · `MCU` | Pomeraju se samo oči. Slika podrhtava sve jače | Lice bledo `#C8A98C`, pozadina `#26332F` | Srce ubrzava, zujanje raste | Ugledao je nešto. Mi još nismo |
 | **09,8–10,4** | `K2` · `crash zoom` | Cela soba se razmaže i pogled poleti u **kutiju** za 13 kadrova | Soba nestaje, ostaje drvo | Usis zvuka, pa rez | Od svega u sobi, prvo vidi štek |
 | **10,4–12,1** | `V11` · `High-angle` u kutiju, spor ulaz | Udar, pa skoro mirno. Svetlo jednom padne | Snop `#C9A85A` tačno na dnu kutije | `Sub hit`, sva kiša nestane, zvono u ušima | **Prazna je.** Svetli pravougaonik u prašini tamo gde je stajao novac |
-| **12,1–13,1** | `V12` · ista kutija, **puna** | Bljesak, pa toplo i meko | Preeksponirana žuta `#F2D98A` | Prigušen akord, prsti listaju novčanice | Tri godine noćnih smena. Bakina ruka preko njegove |
+| **12,1–13,1** | `V12` · ista kutija, **puna** | Bljesak, pa toplo i meko | Preeksponirana žuta `#F2D98A` | Prigušen akord, prsti listaju novčanice | Sve što je zaradio na dva posla. Bakina ruka preko njegove |
 | **13,1–13,6** | `V11/V12` · puna, prazna, puna, prazna | Šest rezova po 1–3 kadra, slika se kida | Toplo i hladno se smenjuju | Digitalni šum zapinje | Glava odbija da prihvati |
 | **13,6–14,4** | `V11` · `ECU`, dno kutije | Skoro `hold` | Bleda mrlja u prašini, sve oko nje tamno | Drugi udar, jedan novčić zazvoni | Ostavili su mu jedan novčić |
 | **14,4–15,2** | `V2` · `ECU` oko, `crash zoom` | Ulaz u zenicu uz drhtaj | Koža `#8C8A78`, beonjača hladna | Udah koji se ne završi, srce | U zenici je kutija. **Ovde puca** |
@@ -52,7 +89,7 @@ Vremena su stvarna, iz montaže. Uzorak traje 62,2 s: 58,3 s radnje, 1 s potpune
 
 ---
 
-# 7. Storyboard B: „Prolaz i izlog" (predlog za uzorak 02)
+# 8. Storyboard: „Prolaz i izlog" (epizoda 3)
 
 | Vreme | Shot ID & Framing | Animation Notes | Lighting & Color | Audio / SFX / VO | Narrative Beat |
 |---|---|---|---|---|---|
@@ -65,6 +102,6 @@ Vremena su stvarna, iz montaže. Uzorak traje 62,2 s: 58,3 s radnje, 1 s potpune
 | **36–42** | `P5` · `Low-angle` ispod ulične lampe | Leptir oko lampe, lice `hold` | Lampa `#E3C778`, senke bez detalja | Zujanje sijalice | Ruka mu ide ka džepu pre nego što on to odluči |
 | **42–48** | `P5b` · `ECU` ruka na džepu | Palac trlja postavu | Topla tačka: karirana postava | Drugi glas, sporiji i dublji: `JP: この角のことは忘れるって、言ったよな。 \| EN: Kono kado no koto wa wasureru tte, itta yo na. \| SR: Rekao si da ćeš zaboraviti ovaj ugao.` Mirno, kao podsetnik | Preti mu neko ko zvuči kao on |
 | **48–57** | `P6` · `POV` iz mraka izloga, lutke u prvom planu | Lutke se ne miču. Jedna je okrenuta drugačije nego u kadru `P1` | Zeleno spolja, crno unutra | Sve prigušeno, kao pod staklom | Ko koga gleda. Erā se jedva osmehne i podiže papir |
-| **57–60** | `P6b` · papir preko celog kadra, **mutan** | `Rack focus` krene ka tekstu i **ne stigne** | Belina papira `#D8D6C4` ispuni sliku | `Hard cut` u tišinu | Rukopis prepoznajemo, reči ne. Čitaćemo ga u 7. epizodi |
+| **57–60** | `P6b` · papir preko celog kadra, **mutan** | `Rack focus` krene ka tekstu i **ne stigne** | Belina papira `#D8D6C4` ispuni sliku | `Hard cut` u tišinu | Rukopis prepoznajemo, reči ne. Čitaćemo ga u 7. epizodi, i tada vidimo da je to garantni list |
 
 **Izmena u odnosu na prompt:** papir se u ovoj sceni vidi, ali se **ne može pročitati**. Tako kraj scene ostaje isti, a obrt sa rukopisom ostaje sačuvan za sedmu epizodu.
