@@ -24,7 +24,7 @@ Osnova je scenario prve epizode, „Što nije bilo suđeno", i listovi likova. G
 | Stavka | Detalj |
 |---|---|
 | Ime | エラ, **Era**. Tako ga zovu otac, drug i baka |
-| Kako postaje エラー | Prvi glitch dopiše jednu crtu: エラ + ー = **エラー** (*erā*, „greška") `[RADNI IZBOR]`. U naslovu uzorka 02 vidi se kako crta upadne u ime |
+| Kako postaje エラー | Prvi glitch dopiše jednu crtu: エラ + ー = **エラー** (*erā*, „greška") `[RADNI IZBOR]`. Kako crta upadne u ime vidi se u naslovu starijeg uzorka 02 |
 | Godine | 7 u tržnom centru, 19 u glavnoj priči `[RADNI IZBOR]` |
 | Poslovi | Prodavnica tehnike pre podne, maskota na dečjim rođendanima posle podne |
 | Dom | Mali stan u staroj zgradi: tatami, kuhinja uz ulaz, pogled na druge zgrade i kišu |

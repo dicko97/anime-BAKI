@@ -1,7 +1,7 @@
 #!/bin/bash
 # Sklapanje čina: slika (role/sve.mkv) + miks.wav + titl.ass.
 #   cin1_sklop.sh glavni   1080p sa blagim zrnom filma, u četiri dela odjednom
-#   cin1_sklop.sh strana   720p bez zrna, za stranicu (CRF=24 podrazumevano)
+#   cin1_sklop.sh strana   720p bez zrna, za stranicu (CRF=27.5 da stane u 32 MB)
 set -e
 cd "$(dirname "$0")"
 # scene su zapisane po bt601 računici; ovde se prevode u bt709, da boje u plejeru budu iste kao na crtežu
@@ -23,7 +23,7 @@ sva4(){ # funkcija: četiri dela odjednom, granice su na rezovima
 }
 mali(){ # početak trajanje broj_dela: 720p bez zrna
   ffmpeg -v error -y -ss $1 -t $2 -i role/sve.mkv -vf "$BOJA,format=yuv420p,setpts=PTS+$1/TB,ass=titl.ass,setpts=PTS-$1/TB,scale=1280:720:flags=lanczos+accurate_rnd,format=yuv420p" \
-    -an -c:v libx264 -preset slow -crf ${CRF:-24} -maxrate 3500k -bufsize 7000k -tune animation -threads 1 $OZN -t $2 zv/mali$3.mkv
+    -an -c:v libx264 -preset slow -crf ${CRF:-27.5} -maxrate 3500k -bufsize 7000k -tune animation -threads 1 $OZN -t $2 zv/mali$3.mkv
 }
 zvuk(){ python3 alat/vrhovi.py miks.wav zv/zvuk_$1.m4a $2; }                      # vrh ispod -1 dB i posle sažimanja
 glavni(){ zvuk glavni 256k; sva4 deo; spoji deo zv/zvuk_glavni.m4a cin1_bozicno_vece.mp4; }
