@@ -154,7 +154,7 @@ Opet je Božićno veče, samo što je sad on onaj koji dolazi sa maskom. Na spis
 | Element | Izbor |
 |---|---|
 | **Likovi** | Svi. Porodica i baka zajedno u istom kadru, prvi put |
-| **Tempo** | Raspored kadrova iz uzorka 02, obrnut: od mraka ka upaljenoj jelki |
+| **Tempo** | Raspored kadrova iz prvog čina prve epizode, obrnut: od mraka ka upaljenoj jelki |
 | **Kamera** | Kamera ulazi u stan pre njega i čeka ga |
 | **Prelazi** | Prvo pretapanje kroz toplu žutu u celoj seriji |
 | **Pozadine** | Napušten tržni centar, stan starice, Erina prazna soba |
